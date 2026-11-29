@@ -14,16 +14,10 @@ public class TripoliL2Test extends AppCompatActivity {
     Button btnStartQuiz;
     Button btnExitQuiz;
     RadioButton radioButtonQuiz1, radioButtonQuiz2;
-    MainConfigApplication myCfg;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        //get config Application pointer
-        myCfg = (MainConfigApplication) getApplication();
-        myCfg.getAppConf().ReadConfig();
-        //Check the local and force it if needed
-        getApplicationContext().getResources().updateConfiguration(myCfg.getAppLocal(), null);
         setContentView(R.layout.activity_tripoli_l2_test);
 
         radioButtonQuiz1 = (RadioButton) findViewById(R.id.radioButtonQuiz1);
@@ -35,27 +29,11 @@ public class TripoliL2Test extends AppCompatActivity {
             @Override
             public void onClick(View v)
             {
-                String questions= "";
-                if(radioButtonQuiz1.isChecked()){
-                    questions = "questions";
-                }
-                else if(radioButtonQuiz2.isChecked()){
-                    questions = "questions_m1";
-                } else {
-                    questions = "questions";
-                }
-                if(myCfg.getAppConf().getQuestionLanguage().equals("0")) {
-                    questions=questions +".xml";
-                }
-                else if(myCfg.getAppConf().getQuestionLanguage().equals("1")) {
-                    questions=questions +"_fr.xml";
-                }
-                else if(myCfg.getAppConf().getQuestionLanguage().equals("2"))  {
-                    questions=questions +"_es.xml";
-                }
-                else {
-                    questions=questions +".xml";
-                }
+                // Only the quiz name is passed; the language suffix (_fr, _es...) is resolved
+                // by QuestionsActivity from the settings and the displayed language.
+                String questions = radioButtonQuiz2.isChecked()
+                        ? QuestionsActivity.QUIZ_M1
+                        : QuestionsActivity.QUIZ_L2;
                 Intent i= new Intent(TripoliL2Test.this, QuestionsActivity.class);
                 i.putExtra("quiz",questions);
                 startActivity(i);

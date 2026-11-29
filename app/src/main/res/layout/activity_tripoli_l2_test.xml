@@ -34,12 +34,12 @@
 
     <TextView
         android:id="@+id/textView3"
-        android:layout_width="247dp"
-        android:layout_height="32dp"
-
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:layout_marginStart="35dp"
+        android:layout_marginEnd="35dp"
         android:layout_below="@+id/imageView"
-        android:text="Select quiz and click the start button" />
+        android:text="@string/select_quiz" />
 
     <RadioGroup
         android:layout_width="wrap_content"

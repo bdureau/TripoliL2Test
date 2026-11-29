@@ -5,8 +5,8 @@
 	<question>
 		<test>¿Cuál de las las leyes de Newton describe mejor el comportamiento de un motor de cohete? </test>
 	<A>a. La primera Ley de Newton: Todo cuerpo permanece en su estado de reposo o de movimiento rectilíneo y uniforme a menos que otros cuerpos actúen sobre él.. </A>
-         <B>b. Newton's Second Law: The rate of change of momentum is proportional to the force impressed and is in the same direction as that force.</B>
-         <C>c. Newton's Third Law: To every action there is always an equal and opposite reaction.</C>
+         <B>b. La segunda ley de Newton: La variación de la cantidad de movimiento es proporcional a la fuerza aplicada y tiene la misma dirección que dicha fuerza.</B>
+         <C>c. La tercera ley de Newton: A toda acción se opone siempre una reacción igual y de sentido contrario.</C>
 		<sol>C</sol>
 		<ans>La respuesta correcta es c. La tercera ley de Newton. La aplicación de una fuerza en una dirección siempre origina una fuerza igual en la dirección opuesta.</ans>
 	</question>
@@ -532,6 +532,46 @@
 		<ans>La respuesta correcta es a. Un ignitor de motor debe entregar el calor suficiente al combustible para provocar su encendido. Este puede ser gas a alta temperatura, partículas calientes, un filamento caliente o una combinación de los tres.
 </ans>
 	</question>
+	<question>
+		<test>La mayoría de los motores de APCP (propulsante compuesto de perclorato de amonio) son de combustión central en lugar de combustión frontal (endburning):</test>
+		<A>a. Porque la mayoría del APCP tiene un impulso específico demasiado bajo para motores de combustión frontal.</A>
+		<B>b. Porque la mayoría del APCP tiene una velocidad de combustión demasiado baja para hacer motores de combustión frontal útiles.</B>
+		<C>c. La premisa es incorrecta; la mayoría de los motores de APCP SON de combustión frontal.</C>
+		<sol>B</sol>
+		<ans>La respuesta correcta es b. El APCP tiene aproximadamente tres veces el impulso específico de la pólvora negra. Pero la mayoría del APCP arde lentamente y necesita una gran superficie de combustión, como en un grano Bates u otra configuración de combustión central, para generar suficientes gases calientes para el vuelo.</ans>
+	</question>
+	<question>
+		<test>¿Cuál es el principal problema en la mayoría de los cohetes de doble despliegue que utilizan un paracaídas de frenado (drogue) y un paracaídas principal?</test>
+		<A>a. El paracaídas de frenado y el principal pueden enredarse fácilmente si no están bien dispuestos.</A>
+		<B>b. El paracaídas de frenado frena demasiado el cohete y este deriva demasiado lejos.</B>
+		<C>c. El paracaídas de frenado no frena lo suficiente el cohete y este aterriza con fuerza.</C>
+		<sol>A</sol>
+		<ans>La respuesta correcta es a. El paracaídas de frenado y el principal deben disponerse normalmente para salir por secciones distintas del cohete, con el fin de reducir al mínimo el riesgo de enredo. En algunos casos no se utiliza paracaídas de frenado para evitar el problema.</ans>
+	</question>
+	<question>
+		<test>Al utilizar un altímetro basado en acelerómetro en un cohete que puede superar Mach 1:</test>
+		<A>a. Debe incorporarse un "retardo de Mach" en el altímetro para evitar el despliegue del sistema de recuperación al pasar Mach.</A>
+		<B>b. Deben practicarse uno o más orificios en la bahía de electrónica para permitir el contacto con la atmósfera durante el vuelo.</B>
+		<C>c. No es necesario hacer ni a ni b.</C>
+		<sol>C</sol>
+		<ans>La respuesta correcta es c. Los acelerómetros miden la aceleración internamente, por completo dentro del chip del acelerómetro. No necesitan contacto con la atmósfera, y los cambios de presión del aire, como el pulso de presión al pasar Mach 1, no afectan al chip del acelerómetro.</ans>
+	</question>
+	<question>
+		<test>Al utilizar un altímetro de sensor de presión en un cohete que no alcanzará Mach 1:</test>
+		<A>a. Deben practicarse uno o más orificios en la base de la ojiva para permitir el contacto con la atmósfera durante el vuelo.</A>
+		<B>b. Puede utilizarse un temporizador, pero no el retardo del motor, como respaldo para el despliegue.</B>
+		<C>c. Deben practicarse uno o más orificios en la bahía de electrónica para permitir el contacto con la atmósfera.</C>
+		<sol>C</sol>
+		<ans>La respuesta correcta es c. Un altímetro de sensor de presión necesita contacto con la atmósfera, por lo que la bahía de electrónica debe estar ventilada.</ans>
+	</question>
+	<question>
+		<test>¿Cuál es el principal inconveniente de los altímetros basados en acelerómetro?</test>
+		<A>a. Son más grandes y, por lo general, mucho más caros que los altímetros de sensor de presión.</A>
+		<B>b. No tienen funciones múltiples como el doble despliegue, el encendido de motores en vuelo (airstarts), etc.</B>
+		<C>c. Pueden no desplegar correctamente si el vuelo se aparta significativamente de la vertical.</C>
+		<sol>C</sol>
+		<ans>La respuesta correcta es c. Los acelerómetros pueden ser muy pequeños, no tienen por qué ser caros y pueden tener las mismas funciones múltiples que los altímetros de sensor de presión. Pero su electrónica supone un vuelo casi vertical, por lo que un vuelo que se aparte significativamente de la vertical puede dar problemas.</ans>
+	</question>
 <question>
 		<test>	¿Qué cubre generalmente en su totalidad la NFPA 1127?</test> 
 
@@ -983,5 +1023,29 @@ Nota: Desde la adopción del Código de seguridad 1127 de Trípoli, ha sido dete
 <C>c)	NFPA 1122</C>
 <sol>A</sol>
 <ans>La respuesta correcta es a</ans>
+	</question>
+	<question>
+		<test>¿Quién puede certificar a un miembro de Tripoli en Nivel 1 o Nivel 2?</test>
+		<A>a. El prefecto.</A>
+		<B>b. Un miembro del TAP.</B>
+		<C>c. Un miembro del Consejo de Administración, el prefecto o un miembro del TAP.</C>
+		<sol>C</sol>
+		<ans>La respuesta correcta es c. Reglas de certificación.</ans>
+	</question>
+	<question>
+		<test>¿Quién puede estar en la zona de lanzamiento durante un lanzamiento de investigación (research) de Tripoli?</test>
+		<A>a. Cualquier persona invitada.</A>
+		<B>b. Cualquier miembro de TRA, NAR, CAR o UKRA.</B>
+		<C>c. Cualquier miembro de Tripoli de 18 años o más.</C>
+		<sol>C</sol>
+		<ans>La respuesta correcta es c. Código de Investigación de Tripoli (Tripoli Research Code).</ans>
+	</question>
+	<question>
+		<test>¿Cuándo es obligatoria la recuperación accionada electrónicamente?</test>
+		<A>a. No hay ninguna obligación, depende del piloto.</A>
+		<B>b. Para un cohete de alta potencia lanzado con un impulso instalado superior a 2560 N·s.</B>
+		<C>c. Para un cohete de alta potencia lanzado con un impulso instalado superior a 5120 N·s.</C>
+		<sol>B</sol>
+		<ans>La respuesta correcta es b. NFPA 1127 4.10.2.</ans>
 	</question>
 </exam>		

@@ -7,6 +7,8 @@ import android.content.res.AssetManager;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.text.Html;
+import android.text.TextUtils;
+import android.util.Log;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -15,9 +17,7 @@ import android.widget.TextView;
 
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;
-import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
-import org.xml.sax.SAXException;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -26,6 +26,12 @@ import java.util.Random;
 
 
 public class QuestionsActivity extends AppCompatActivity {
+    private static final String TAG = "QuestionsActivity";
+
+    /** Quiz names passed in the "quiz" extra (without language suffix nor extension). */
+    public static final String QUIZ_L2 = "questions";
+    public static final String QUIZ_M1 = "questions_m1";
+
     Button btnA;
     Button btnB;
     Button btnC;
@@ -48,8 +54,9 @@ public class QuestionsActivity extends AppCompatActivity {
     static final String NODE_SOL = "sol";
     static final String NODE_ANS = "ans";
 
-    private AlertDialog.Builder valQuestionBuilder;// =new AlertDialog.Builder(this);
+    private AlertDialog.Builder valQuestionBuilder;
     private AlertDialog valQuestionAlert;
+    private AlertDialog resultAlert;
     XMLDOMParser parser;
     NodeList nodeList;
     private Element e;
@@ -59,7 +66,8 @@ public class QuestionsActivity extends AppCompatActivity {
     private int count_done = 0;
     private int maxNode=0;
     private boolean done = false;
-    private boolean endQuiz= false;
+    /** true once the displayed question has been answered: prevents counting the same answer twice. */
+    private boolean questionAnswered = false;
     MainConfigApplication myCfg;
 
     @Override
@@ -69,9 +77,6 @@ public class QuestionsActivity extends AppCompatActivity {
 
         //get config Application pointer
         myCfg = (MainConfigApplication) getApplication();
-        myCfg.getAppConf().ReadConfig();
-        //Check the local and force it if needed
-        getApplicationContext().getResources().updateConfiguration(myCfg.getAppLocal(), null);
 
         setContentView(R.layout.activity_questions);
         btnA = (Button)findViewById(R.id.butA);
@@ -123,9 +128,6 @@ public class QuestionsActivity extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-        // Handle action bar item clicks here. The action bar will
-        // automatically handle clicks on the Home/Up button, so long
-        // as you specify a parent activity in AndroidManifest.xml.
         int id = item.getItemId();
 
         if (id == R.id.action_restart) {
@@ -153,55 +155,99 @@ public class QuestionsActivity extends AppCompatActivity {
         return super.onOptionsItemSelected(item);
     }
 
+    /*
+     * The answer dialog is no longer dismissed in onPause(): it stays displayed when the user
+     * comes back, so the quiz continues normally with "OK" (and the answer cannot be counted twice).
+     * Dialogs are only closed when the activity is destroyed, to avoid window leaks.
+     */
     @Override
-    public void onPause()
+    protected void onDestroy()
     {
-        super.onPause();
-        if(valQuestionAlert != null)
-        {
+        dismissDialogs();
+        super.onDestroy();
+    }
+
+    private void dismissDialogs() {
+        if (valQuestionAlert != null && valQuestionAlert.isShowing()) {
             valQuestionAlert.dismiss();
         }
+        if (resultAlert != null && resultAlert.isShowing()) {
+            resultAlert.dismiss();
+        }
     }
+
+    /** Name of the asset to open: quiz name + language suffix (_fr, _es or nothing for English). */
+    private String getQuestionsFileName(String quiz) {
+        return quiz + myCfg.getQuestionsFileSuffix(this) + ".xml";
+    }
+
     private void StartQuiz(){
+        dismissDialogs();
         parser = new XMLDOMParser();
         valQuestionBuilder =new AlertDialog.Builder(this);
         valQuestionBuilder.setCancelable(false);
-        valQuestionBuilder.setPositiveButton("OK", new DialogInterface.OnClickListener() {
+        valQuestionBuilder.setPositiveButton(R.string.ok, new DialogInterface.OnClickListener() {
             public void onClick(final DialogInterface dialog, final int id) {
-                Quiz();
                 dialog.dismiss();
+                if (count_done >= maxNode) {
+                    ShowResult();   // last question answered
+                } else {
+                    Quiz();         // next question
+                }
             }
         });
         //on initialise
         d = 0;
-        endQuiz= false;
         PassedAns = 0;
         count_done=0;
+        done = false;
+        questionAnswered = false;
+        nodeList = null;
+        maxNode = 0;
         AssetManager manager = getAssets();
-        InputStream stream;
         already_done = new int[1000];
 
         gen = new Random();
         // prepare questions
-        try {
-            String questions;
-            Intent myIntent = getIntent(); // gets the previously created intent
-            questions = myIntent.getStringExtra("quiz");
-
-            stream = manager.open(questions);
-            Document doc = parser.getDocument(stream);
-
-            // Get elements by name question
-            nodeList = doc.getElementsByTagName(NODE_QUESTION);
-            maxNode =nodeList.getLength();
-                    Quiz();
-        } catch (IOException e1) {
-            e1.printStackTrace();
+        String quiz = getIntent().getStringExtra("quiz");
+        if (!QUIZ_M1.equals(quiz)) {
+            quiz = QUIZ_L2;
         }
+        String fileName = getQuestionsFileName(quiz);
+        InputStream stream = null;
+        try {
+            try {
+                stream = manager.open(fileName);
+            } catch (IOException notTranslated) {
+                // No translation for this language: fall back to the English questions
+                Log.w(TAG, "Missing questions file " + fileName + ", using English", notTranslated);
+                stream = manager.open(quiz + ".xml");
+            }
+            Document doc = parser.getDocument(stream);
+            if (doc != null) {
+                // Get elements by name question
+                nodeList = doc.getElementsByTagName(NODE_QUESTION);
+                maxNode = nodeList.getLength();
+            }
+        } catch (IOException e1) {
+            Log.e(TAG, "Unable to read questions", e1);
+        } finally {
+            if (stream != null) {
+                try {
+                    stream.close();
+                } catch (IOException ignored) {
+                }
+            }
+        }
+        Quiz();
     }
 
     private void ValidateQuestion(String butName) {
-       // Element
+        // Ignore the click if there is no question displayed or if it has already been answered
+        if (nodeList == null || d == 0 || questionAnswered) {
+            return;
+        }
+        questionAnswered = true;
         e = (Element) nodeList.item(d-1);
         sol = parser.getValue(e, NODE_SOL);
         answer=parser.getValue(e, NODE_ANS);
@@ -209,20 +255,19 @@ public class QuestionsActivity extends AppCompatActivity {
         {
             //Correct
             valQuestionBuilder.setMessage(answer);
-            valQuestionBuilder.setTitle("Correct!!");
+            valQuestionBuilder.setTitle(R.string.answer_correct);
             PassedAns ++;
         }
         else
         {
             //InCorrect
-            valQuestionBuilder.setMessage(Html.fromHtml("<font color='#FF0000'>"+ answer+ "</font>"));
-            valQuestionBuilder.setTitle("Wrong!!");
+            valQuestionBuilder.setMessage(Html.fromHtml("<font color='#FF0000'>"+ TextUtils.htmlEncode(answer) + "</font>"));
+            valQuestionBuilder.setTitle(R.string.answer_wrong);
         }
         valQuestionAlert = valQuestionBuilder.create();
         valQuestionAlert.show();
-        if (count_done == maxNode)
-            endQuiz=true;
     }
+
     private void Quiz() {
 
         if (count_done < maxNode) {
@@ -243,6 +288,7 @@ public class QuestionsActivity extends AppCompatActivity {
             }
 
             done = false;
+            questionAnswered = false;
 
             //Element
             e = (Element) nodeList.item(d-1);
@@ -251,38 +297,46 @@ public class QuestionsActivity extends AppCompatActivity {
             rep_B.setText(parser.getValue(e, NODE_B));
             rep_C.setText(parser.getValue(e, NODE_C));
             oneOffX.setText((count_done) + "/" + maxNode);
-
-        }else if (endQuiz){
-            count_done=0;
-            final AlertDialog.Builder builder = new AlertDialog.Builder(this);
-            //
-            builder.setCancelable(false);
-
-            builder.setPositiveButton("YES", new DialogInterface.OnClickListener() {
-                public void onClick(final DialogInterface dialog, final int id) {
-                    StartQuiz();
-                    dialog.cancel();
-                }
-            });
-            builder.setNegativeButton("NO", new DialogInterface.OnClickListener() {
-                public void onClick(final DialogInterface dialog, final int id) {
-                    dialog.cancel();
-                }
-            });
-            if (( (100* PassedAns) / nodeList.getLength())> 90 )
-            {
-                //Correct
-                builder.setMessage("Your score is:" + ( 100* PassedAns / nodeList.getLength()));
-                builder.setTitle("You have passed");
-            }
-            else
-            {
-                //InCorrect
-                builder.setMessage(Html.fromHtml("<font color='#FF0000'>"+ "Your score is:" + ( 100* PassedAns / nodeList.getLength())+ "</font>"));
-                builder.setTitle("You have failed!! \n Do you want to try again?");
-            }
-            final AlertDialog alert = builder.create();
-            alert.show();
         }
+    }
+
+    /** End of the quiz: show the score. "Yes" restarts a new quiz, "No" goes back to the home screen. */
+    private void ShowResult() {
+        if (maxNode == 0) {
+            return;
+        }
+        int score = (100 * PassedAns) / maxNode;
+        String message = getString(R.string.quiz_score, score) + "\n" + getString(R.string.quiz_try_again);
+
+        final AlertDialog.Builder builder = new AlertDialog.Builder(this);
+        builder.setCancelable(false);
+
+        builder.setPositiveButton(R.string.yes, new DialogInterface.OnClickListener() {
+            public void onClick(final DialogInterface dialog, final int id) {
+                dialog.dismiss();
+                StartQuiz();
+            }
+        });
+        builder.setNegativeButton(R.string.no, new DialogInterface.OnClickListener() {
+            public void onClick(final DialogInterface dialog, final int id) {
+                dialog.dismiss();
+                finish();
+            }
+        });
+        if (score > 90)
+        {
+            //Passed
+            builder.setTitle(R.string.quiz_passed);
+            builder.setMessage(message);
+        }
+        else
+        {
+            //Failed
+            builder.setTitle(R.string.quiz_failed);
+            builder.setMessage(Html.fromHtml("<font color='#FF0000'>"
+                    + TextUtils.htmlEncode(message).replace("\n", "<br>") + "</font>"));
+        }
+        resultAlert = builder.create();
+        resultAlert.show();
     }
 }

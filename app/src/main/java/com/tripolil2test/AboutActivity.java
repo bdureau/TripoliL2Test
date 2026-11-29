@@ -7,15 +7,9 @@ import android.widget.Button;
 
 public class AboutActivity extends AppCompatActivity {
     Button btnDismiss;
-    MainConfigApplication myCfg;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        //get config Application pointer
-        myCfg = (MainConfigApplication) getApplication();
-        myCfg.getAppConf().ReadConfig();
-        //Check the local and force it if needed
-        getApplicationContext().getResources().updateConfiguration(myCfg.getAppLocal(), null);
         setContentView(R.layout.activity_about);
 
         btnDismiss = (Button)findViewById(R.id.butDismiss);

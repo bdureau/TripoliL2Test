@@ -30,4 +30,22 @@
     <string name="menu_help">Aide</string>
     <string name="menu_about">A propos</string>
 
+    <!-- Ecran principal -->
+    <string name="select_quiz">Choisissez un quiz puis appuyez sur Commencer</string>
+
+    <!-- Langues -->
+    <string name="language_phone">Langue du téléphone</string>
+    <string name="language_same_as_app">Identique à l\'application</string>
+
+    <!-- Quiz -->
+    <string name="ok">OK</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="answer_correct">Bonne réponse !</string>
+    <string name="answer_wrong">Mauvaise réponse !</string>
+    <string name="quiz_passed">Vous avez réussi</string>
+    <string name="quiz_failed">Vous avez échoué</string>
+    <string name="quiz_score">Votre score : %1$d %%</string>
+    <string name="quiz_try_again">Voulez-vous recommencer ?</string>
+
 </resources>

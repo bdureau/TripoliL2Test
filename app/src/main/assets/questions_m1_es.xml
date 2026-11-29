@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<exam>
+    <question>
+        <test>¿Qué fuerzas están presentes durante el ascenso de un cohete y afectarán negativamente a la altitud que alcanza?</test>
+        <A>A. La inercia y la resistencia aerodinámica.</A>
+        <B>B. La gravedad y la resistencia aerodinámica.</B>
+        <C>C. El empuje y la cantidad de movimiento.</C>
+        <sol>B</sol>
+        <ans>B. La gravedad está siempre presente y se opone al vuelo vertical durante la fase de ascenso. La resistencia aerodinámica, determinada por el diseño y la construcción del cohete, opone una resistencia aerodinámica al vuelo vertical durante la fase de ascenso.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué fuerzas están presentes durante el ascenso de un cohete y aumentarán la altitud que alcanza?</test>
+        <A>A. El empuje y la cantidad de movimiento.</A>
+        <B>B. El empuje y la inercia.</B>
+        <C>C. La gravedad y la resistencia aerodinámica.</C>
+        <sol>A</sol>
+        <ans>A. El empuje lo proporciona el motor durante la fase propulsada del ascenso; la cantidad de movimiento se acumula durante la fase propulsada y lleva al cohete hacia arriba durante la fase de vuelo inercial (coast), reduciéndose progresivamente por la gravedad y la resistencia aerodinámica hasta que el cohete alcanza el apogeo.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué relación tiene la Tercera Ley de Newton, "a toda acción se opone siempre una reacción igual y de sentido contrario", con la forma en que un cohete asciende impulsado por su motor?</test>
+        <A>A. El calor producido por la combustión del propulsante eleva el cohete.</A>
+        <B>B. La llama del propulsante en combustión produce una sustentación aerodinámica que eleva el cohete.</B>
+        <C>C. Los gases a presión producidos por la combustión del propulsante hacen que el cohete acelere en sentido contrario al de los gases expulsados.</C>
+        <sol>C</sol>
+        <ans>C. La Tercera Ley de Newton establece que aplicar una fuerza en un sentido siempre produce una fuerza igual en el sentido opuesto.</ans>
+    </question>
+
+    <question>
+        <test>Dos cohetes son idénticos salvo en su peso: uno pesa 2 libras y el otro 3 libras. Ambos se lanzan en las mismas condiciones con el mismo tipo de motor. ¿Qué resultado cabe esperar?</test>
+        <A>A. El cohete de 2 libras alcanza una altitud mayor.</A>
+        <B>B. El cohete de 3 libras alcanza una altitud mayor.</B>
+        <C>C. Ambos cohetes alcanzan la misma altitud.</C>
+        <sol>A</sol>
+        <ans>A. Cabe esperar que el cohete de 2 libras alcance una altitud mayor, ya que la fuerza de la gravedad, que se opone al vuelo vertical durante el ascenso, será menor que en el cohete de 3 libras.</ans>
+    </question>
+
+    <question>
+        <test>Dos cohetes idénticos viajan a velocidades diferentes. ¿Cuál de ellos sufre una mayor fuerza de resistencia aerodinámica?</test>
+        <A>A. El cohete que se mueve más despacio.</A>
+        <B>B. El cohete que se mueve más rápido.</B>
+        <C>C. Ambos sufren la misma fuerza de resistencia aerodinámica.</C>
+        <sol>B</sol>
+        <ans>B. Todos los cohetes tienen un coeficiente de resistencia (Cd) determinado por su diseño y construcción. La fuerza de resistencia aumenta progresivamente con la velocidad al desplazarse por el aire. Por tanto, de dos cohetes idénticos (con el mismo Cd), el que viaja a mayor velocidad generará más resistencia.</ans>
+    </question>
+
+    <question>
+        <test>Para reducir el efecto de la resistencia aerodinámica en un cohete:</test>
+        <A>A. Redondear los bordes de ataque de las aletas del cohete.</A>
+        <B>B. Añadir un cono de cola (boat tail) en el extremo posterior del cohete.</B>
+        <C>C. Tanto A como B.</C>
+        <sol>C</sol>
+        <ans>C. Los bordes de aleta redondeados generan menos resistencia que los cuadrados, y los conos de cola reducen la "resistencia de base", que es mayor cuando el extremo posterior del cohete es plano.</ans>
+    </question>
+
+    <question>
+        <test>El Centro de Presión (CP) de un cohete se define generalmente como:</test>
+        <A>A. El punto de equilibrio del cohete sin el motor.</A>
+        <B>B. El punto en el que se centra la sustentación aerodinámica del cohete.</B>
+        <C>C. La superficie total de las aletas, el fuselaje y la ojiva dividida por dos.</C>
+        <sol>B</sol>
+        <ans>B. El centro de presión (CP) es el punto del cohete en el que se centra la sustentación aerodinámica. Esto significa que, si el cohete tiene un ángulo de ataque distinto de cero, la sustentación aerodinámica por delante de este punto se equilibra con la sustentación aerodinámica por detrás de él.</ans>
+    </question>
+
+    <question>
+        <test>El Centro de Gravedad (o Centro de Masa) es el punto en el que:</test>
+        <A>A. El cohete es más pesado.</A>
+        <B>B. Se centra la sustentación aerodinámica.</B>
+        <C>C. Hay la misma cantidad de masa por detrás del punto que por delante.</C>
+        <sol>C</sol>
+        <ans>C. Dicho de forma sencilla, el centro de gravedad (CG) es el punto en el que el cohete queda en equilibrio longitudinal si se apoya sobre un borde o se suspende de una cuerda.</ans>
+    </question>
+
+    <question>
+        <test>Para un cohete intrínsecamente estable, ¿qué afirmación sobre el centro de gravedad (CG) y el centro de presión (CP) es verdadera?</test>
+        <A>A. El CG debe estar por delante del CP respecto al sentido de vuelo deseado.</A>
+        <B>B. El CG debe estar por detrás del CP respecto al sentido de vuelo deseado.</B>
+        <C>C. El CG debe desplazarse hacia delante (en el sentido de vuelo deseado) durante la combustión del motor.</C>
+        <sol>A</sol>
+        <ans>A. El centro de presión (CP) es el punto donde se centra la sustentación aerodinámica que aparece cuando el cohete tiene un ángulo de ataque distinto de cero. En un cohete aerodinámicamente estable, con el CP por detrás del centro de gravedad (CG), la sustentación centrada detrás del CG crea un momento corrector que devuelve el cohete a un ángulo de ataque de cero grados. Por el contrario, si el CP está por delante del CG, la sustentación intentará dar la vuelta al cohete para que el CP vuelva a quedar detrás del CG. Este "volteo" resultante es característico de un cohete inestable.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es la relación recomendada como "regla práctica" entre el Centro de Gravedad (CG) y el Centro de Presión (CP) para un cohete estable?</test>
+        <A>A. El centro de gravedad debe estar prácticamente en el mismo punto que el centro de presión.</A>
+        <B>B. El cohete debe equilibrarse en el centro de gravedad o cerca de él.</B>
+        <C>C. El centro de gravedad debe estar al menos un diámetro del fuselaje por delante del centro de presión.</C>
+        <sol>C</sol>
+        <ans>C. Mantener el centro de gravedad (CG) un diámetro del fuselaje por delante del centro de presión (CP) suele proporcionar un margen de estabilidad adecuado.</ans>
+    </question>
+
+    <question>
+        <test>Un cohete de 2" de diámetro, con su motor instalado, tiene el Centro de Gravedad (CG) dos pulgadas por detrás del Centro de Presión (CP). ¿Es probable que este cohete sea estable?</test>
+        <A>A. No, el CG debería estar al menos dos diámetros del fuselaje por detrás del CP.</A>
+        <B>B. No, el CP debe estar por detrás del CG para que el cohete sea estable.</B>
+        <C>C. Sí, el CP está un diámetro del fuselaje por delante del CG.</C>
+        <sol>B</sol>
+        <ans>B. Un cohete que tiene el centro de presión (CP) por delante del centro de gravedad (CG) siempre será inestable, sea cual sea la distancia entre ambos puntos.</ans>
+    </question>
+
+    <question>
+        <test>Si quisiera desplazar el CP para mejorar la estabilidad, lo haría:</test>
+        <A>A. Añadiendo peso en la ojiva.</A>
+        <B>B. Aumentando el tamaño de las aletas.</B>
+        <C>C. Reduciendo el tamaño de las aletas.</C>
+        <sol>B</sol>
+        <ans>B. Aumentar el tamaño de las aletas desplaza el CP hacia atrás y mejora el margen de estabilidad. Reducir el tamaño de las aletas disminuye la estabilidad. Añadir peso en la ojiva mejora la estabilidad, pero desplazando el CG, no el CP.</ans>
+    </question>
+
+    <question>
+        <test>Cuando el CG está por detrás del CP, el cohete podría:</test>
+        <A>A. Orientarse hacia el viento tras el despegue.</A>
+        <B>B. Perder una o más aletas ("shred") antes de adoptar una trayectoria errática.</B>
+        <C>C. Dar vueltas sobre sí mismo o adoptar de otro modo una trayectoria errática.</C>
+        <sol>C</sol>
+        <ans>C. Un cohete que tiene el centro de gravedad (CG) por detrás del centro de presión (CP) será inestable y, por tanto, puede dar vueltas o volar de forma errática.</ans>
+    </question>
+
+    <question>
+        <test>Se puede aumentar el margen de estabilidad de un cohete:</test>
+        <A>A. Añadiendo peso en la ojiva.</A>
+        <B>B. Haciendo las aletas más pequeñas.</B>
+        <C>C. Usando más epoxi en la unión de las aletas para que queden más firmemente fijadas.</C>
+        <sol>A</sol>
+        <ans>A. Añadir peso en la ojiva desplaza el CG hacia delante, lo que mejora la estabilidad. Hacer las aletas más pequeñas desplaza el CP hacia delante, lo que reduce la estabilidad. Usar más epoxi añade peso en la parte trasera del cohete, lo que desplaza el CG hacia atrás y reduce el margen de estabilidad.</ans>
+    </question>
+
+    <question>
+        <test>Un cohete de 2" de diámetro, con su motor instalado, tiene el Centro de Gravedad (CG) diez pulgadas por delante del Centro de Presión (CP). ¿Qué es lo más probable que ocurra?</test>
+        <A>A. El cohete puede hacer "skywriting" (trayectoria en zigzag). No es estable.</A>
+        <B>B. El cohete puede orientarse hacia el viento (weathercocking) tras el despegue.</B>
+        <C>C. El cohete puede volar demasiado despacio porque es demasiado largo.</C>
+        <sol>B</sol>
+        <ans>B. El cohete tiene un margen de estabilidad de 5 calibres y es sobreestable. Todos los cohetes pueden orientarse hacia el viento, pero es más probable que ocurra en los cohetes sobreestables.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué tres cosas mejorarán la estabilidad de un cohete?</test>
+        <A>A. Añadir peso en la ojiva, alargar el cohete o aumentar el número de aletas.</A>
+        <B>B. Añadir peso en la ojiva, alargar el cohete o hacer las aletas más pequeñas.</B>
+        <C>C. Añadir peso en la ojiva, usar un motor más grande o hacer las aletas más pequeñas.</C>
+        <sol>A</sol>
+        <ans>A. Añadir peso en la ojiva y alargar el cohete desplaza el CG hacia delante, y aumentar el número de aletas desplaza el CP hacia atrás.</ans>
+    </question>
+
+    <question>
+        <test>Si el tiempo de combustión de un motor J200 es de 4 segundos, ¿cuál es el impulso total del motor?</test>
+        <A>A. 50 newton-segundo</A>
+        <B>B. 800 newton-segundo</B>
+        <C>C. 800 newtons</C>
+        <sol>B</sol>
+        <ans>B. Según la convención de designación de motores, un motor J200 tiene un empuje medio de 200 newtons. Multiplicando el empuje medio (200 newtons) por el tiempo de combustión (4 segundos) se obtiene un impulso total de 800 newton-segundo.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál de los motores siguientes tiene el mayor impulso total?</test>
+        <A>A. H100</A>
+        <B>B. H200</B>
+        <C>C. I100</C>
+        <sol>C</sol>
+        <ans>C. La clase H corresponde a un impulso total de 160 a 320 newton-segundo y la clase I a un impulso total de 321 a 640 newton-segundo.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál de los motores siguientes tiene el mayor empuje medio?</test>
+        <A>A. H100</A>
+        <B>B. H200</B>
+        <C>C. I100</C>
+        <sol>B</sol>
+        <ans>B. Aunque el impulso total del motor I es mayor que el del motor H, el empuje medio del motor H200 es de 200 newtons frente a los 100 newtons del motor I100.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué significa la designación de motor H180-8?</test>
+        <A>A. El motor tiene entre 160 y 320 newton-segundo de impulso total, un empuje medio de 180 newtons y 8 segundos entre el encendido del motor y la eyección.</A>
+        <B>B. El motor tiene 180 newton-segundo de impulso total, un empuje medio de 180 newtons y 8 segundos entre el fin de la combustión y la eyección.</B>
+        <C>C. El motor tiene entre 160 y 320 newton-segundo de impulso total, un empuje medio de 180 newtons y 8 segundos entre el fin de la combustión y la eyección.</C>
+        <sol>C</sol>
+        <ans>C. Es un motor de clase H con un impulso total entre 160,01 y 320 newton-segundo, un empuje medio de 180 newtons y un retardo de eyección de 8 segundos desde el fin de la combustión.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué es un newton?</test>
+        <A>A. La fuerza necesaria para acelerar un kilogramo hasta una velocidad de un metro por segundo en un segundo.</A>
+        <B>B. La fuerza necesaria para acelerar una libra hasta una velocidad de un pie por segundo en un segundo.</B>
+        <C>C. La fuerza necesaria para acelerar un kilogramo hasta una velocidad de un pie por segundo en un segundo.</C>
+        <sol>A</sol>
+        <ans>A. El newton es la unidad de fuerza del sistema internacional (métrico) y es la fuerza necesaria para acelerar un kilogramo (2,2 lb) hasta una velocidad de un metro (39,4 pulgadas) por segundo en un segundo.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es una buena pauta para determinar cuánto peso puede elevar un motor de forma segura?</test>
+        <A>A. Usar un motor con un empuje medio, convertido a libras, al menos igual al peso del cohete listo para el vuelo, medido en libras.</A>
+        <B>B. Usar un motor con un empuje medio, convertido a libras, al menos 5 veces mayor que el peso del cohete listo para el vuelo, medido en libras.</B>
+        <C>C. Usar un motor con un empuje medio, medido en newtons, al menos 5 veces mayor que el peso del cohete listo para el vuelo, medido en libras.</C>
+        <sol>B</sol>
+        <ans>B. Una relación empuje/peso de 5:1 es una buena pauta mínima, ¡pero asegúrese de usar las mismas unidades a ambos lados de la relación! Cuando hace viento, conviene considerar una relación empuje/peso superior a 5:1.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué método de recuperación no se considera un método de recuperación activo y NO es probable que sea seguro para un cohete de alta potencia?</test>
+        <A>A. Paracaídas único.</A>
+        <B>B. Doble despliegue con paracaídas de frenado (drogue) y paracaídas principal.</B>
+        <C>C. Recuperación por volteo (tumble recovery).</C>
+        <sol>C</sol>
+        <ans>C. En general, la recuperación por volteo solo es segura para cohetes pequeños y/o muy ligeros, que normalmente serán modelos de cohete. Un cohete construido con la robustez y/o el tamaño suficientes para soportar estructuralmente motores de alta potencia difícilmente será lo bastante ligero o pequeño para una recuperación por volteo segura.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué material de cordón de choque (shock cord) es habitual en los modelos de cohete, pero no es lo suficientemente resistente para soportar las fuerzas adicionales del despliegue en cohetes de alta potencia más grandes?</test>
+        <A>A. Kevlar.</A>
+        <B>B. Nailon trenzado.</B>
+        <C>C. Elástico.</C>
+        <sol>C</sol>
+        <ans>C. Los cordones de choque elásticos, habituales en los modelos de cohete, difícilmente soportarán el mayor peso, tamaño y prestaciones de vuelo de los cohetes de alta potencia.</ans>
+    </question>
+
+    <question>
+        <test>Su programa de simulación recomienda un retardo de eyección de 8 segundos para su cohete con el motor que piensa usar. La simulación supone ausencia de viento, pero en el campo de lanzamiento el viento sopla a 15 millas por hora. ¿Cuál es el mejor ajuste del retardo de la carga de eyección?</test>
+        <A>A. Usar un retardo de eyección más corto.</A>
+        <B>B. Mantener el mismo retardo.</B>
+        <C>C. Usar un retardo de eyección más largo.</C>
+        <sol>A</sol>
+        <ans>A. El cohete se curvará hacia el viento y alcanzará un apogeo más bajo y antes.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué puede ocurrir si la ojiva de su cohete está encajada con holgura en el fuselaje?</test>
+        <A>A. La ojiva se separará fácilmente al dispararse la carga de eyección, lo que aumenta las probabilidades de un lanzamiento con éxito.</A>
+        <B>B. La ojiva se separará cuando el cohete describa su arco, por lo que el sistema de recuperación se desplegará con seguridad.</B>
+        <C>C. El fuselaje puede frenarse por la resistencia aerodinámica y dejar que la ojiva se separe del cohete, provocando una separación por resistencia (drag separation) y un despliegue prematuro del sistema de recuperación.</C>
+        <sol>C</sol>
+        <ans>C. La separación por resistencia se produce porque la resistencia aerodinámica de la sección trasera del cohete, donde están las aletas, suele ser mayor que la de la ojiva o la sección delantera. Si la ojiva no está lo bastante ajustada como para poder levantar todo el cohete sujetándolo por ella, la sección trasera puede separarse de la ojiva. Cuanto más pesada sea la ojiva, más acusado será el problema, porque la ojiva tiene más cantidad de movimiento propia. Una retención positiva, como pasadores de cizalla (shear pins), puede utilizarse para reducir los casos de separación por resistencia.</ans>
+    </question>
+
+    <question>
+        <test>Su programa de simulación calcula que su cohete alcanzará la estabilidad aerodinámica justo antes de salir de un riel de lanzamiento de 12 pies. En el campo de lanzamiento solo hay rieles de 6 pies. Debería:</test>
+        <A>A. Lanzar el cohete desde el riel de 6 pies. Su CG está al menos un diámetro del fuselaje por delante del CP, así que la longitud del riel no importa.</A>
+        <B>B. Usar un motor "más rápido" (con mayor empuje inicial) para que el cohete alcance la velocidad suficiente para la estabilidad aerodinámica en una distancia más corta.</B>
+        <C>C. Usar el riel de 6 pies, pero inclinarlo para que tenga menos efecto sobre la estabilidad aerodinámica.</C>
+        <sol>B</sol>
+        <ans>B. Todos los cohetes tienen una distancia mínima que deben recorrer desde el despegue para ser aerodinámicamente estables, que depende del diseño y la construcción del cohete, así como de las características de impulso del motor utilizado. Si un cohete necesita 12 pies para alcanzar un vuelo estable con un motor determinado, esa distancia puede reducirse para el mismo cohete usando un motor con mayor impulso medio/inicial ("más rápido").</ans>
+    </question>
+
+    <question>
+        <test>Quiere que su cohete alcance velocidades elevadas. Para minimizar la resistencia de las guías de lanzamiento, puede de forma segura:</test>
+        <A>A. Usar una torre de lanzamiento que guíe la trayectoria del cohete sin necesidad de guías en el cohete que generen resistencia.</A>
+        <B>B. Fijar las guías (launch lugs) con cinta adhesiva para que se desprendan después de salir de la varilla de lanzamiento.</B>
+        <C>C. Usar un solo patín de riel (rail button). Un solo patín genera menos resistencia que dos.</C>
+        <sol>A</sol>
+        <ans>A. Las guías y los patines de riel siempre añaden algo de resistencia al cohete. Sin embargo, debilitar su fijación o usar menos guías/patines no es una forma segura ni eficaz de reducir esa resistencia. Las guías o patines pueden suprimirse por completo si el cohete se lanza desde una torre de lanzamiento correctamente configurada para mantener el cohete alineado verticalmente desde el despegue hasta la distancia necesaria para alcanzar la velocidad mínima de estabilidad.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es el método de fijación de aletas más débil y que, aunque es popular en los modelos de cohete, podría no ser lo bastante resistente para los cohetes de alta potencia?</test>
+        <A>A. Fijar las aletas al tubo del motor a través de ranuras en el fuselaje ("through the wall").</A>
+        <B>B. Fijar las aletas directamente al fuselaje con cola de carpintero.</B>
+        <C>C. Fijar las aletas directamente al fuselaje y reforzarlas después con capas de tejido de fibra de vidrio pegadas con epoxi de punta a punta de aleta.</C>
+        <sol>B</sol>
+        <ans>B. Aunque este método se usa con frecuencia en cohetes de baja potencia, suele ser más débil que los demás. La fijación de las aletas debe tenerse muy en cuenta al construir cohetes para motores de alta potencia, que pueden tener niveles de empuje muy elevados. Las aletas "through the wall" pueden fijarse tanto al tubo del motor como al fuselaje, lo que refuerza la unión. En los cohetes de diámetro mínimo, las aletas se fijan directamente al fuselaje, pero se compensa usando materiales y adhesivos más resistentes y, a menudo, un refuerzo de fibra de vidrio o de carbono de punta a punta.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es una posible consecuencia peligrosa de usar un material de aleta demasiado fino o débil para su cohete y el motor que utiliza?</test>
+        <A>A. El cohete no alcanzará la misma altitud que habría alcanzado con aletas más resistentes.</A>
+        <B>B. Las aletas podrían desprenderse en pleno vuelo y volver inestable el cohete (un "shred").</B>
+        <C>C. El cohete alcanzará una altitud mayor que con un material de aleta más pesado.</C>
+        <sol>B</sol>
+        <ans>B. Las aletas están sometidas a fuerzas aerodinámicas que pueden hacerlas flexionar. La magnitud de esta flexión, a veces llamada flameo (fin flutter), depende de la rigidez del material, pero también de la forma de la aleta y de la velocidad del cohete. Por encima de una velocidad crítica, esta flexión puede debilitar la unión de la aleta y provocar que se desprenda en pleno vuelo. Lo mismo puede ocurrir con aletas mal fijadas. Cuando las aletas se desprenden en vuelo, el CP cambia y el cohete se vuelve inestable.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál de los siguientes es un cohete complejo?</test>
+        <A>A. Un cohete con un grupo de motores (cluster).</A>
+        <B>B. Tanto A como C.</B>
+        <C>C. Un cohete con más de una etapa.</C>
+        <sol>B</sol>
+        <ans>B. Según la NFPA 1127, 3.3.13.1.1 Cohete complejo de alta potencia: cohete de alta potencia de varias etapas o propulsado por dos o más motores.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué motor NO se considera un motor de alta potencia?</test>
+        <A>A. Un motor con 150 newton-segundo de impulso total, un empuje medio de 60 newtons y 55 gramos de propulsante.</A>
+        <B>B. Un motor con 200 newton-segundo de impulso total, un empuje medio de 70 newtons y 80 gramos de propulsante.</B>
+        <C>C. Un motor con 140 newton-segundo de impulso total, un empuje medio de 85 newtons y 130 gramos de propulsante.</C>
+        <sol>A</sol>
+        <ans>A. Según el Código de Seguridad de Alta Potencia, un motor de alta potencia es un motor que tiene más de 160 newton-segundo pero no más de 40 960 newton-segundo de impulso total, o que produce un empuje medio superior a 80 newtons, o que contiene más de 125 gramos de propulsante. Fíjese en el uso de la "o": si se cumple cualquiera de los tres criterios, el motor es de alta potencia.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál de los siguientes se considera un cohete de alta potencia?</test>
+        <A>A. Un cohete con un motor cuyo empuje medio supera los 80 newtons.</A>
+        <B>B. Un cohete con un motor de más de 160 newton-segundo de impulso total.</B>
+        <C>C. Tanto A como B.</C>
+        <sol>C</sol>
+        <ans>C. Según la NFPA 1127, 3.3.13.1 Cohete de alta potencia: vehículo cohete que (1) está propulsado por uno o más motores de alta potencia (ver arriba); o (2) está propulsado por una combinación de motores de modelo con un impulso total instalado de más de 320 N·s (71,9 lb·s); o (3) está propulsado por una combinación de motores de modelo con más de 125 g (4,4 oz) de propulsante en total; o (4) pesa más de 1500 g (53 oz) con el/los motor(es) instalado(s).</ans>
+    </question>
+
+    <question>
+        <test>Un cohete de alta potencia con su motor instalado pesa:</test>
+        <A>A. Más de 1 libra.</A>
+        <B>B. Más de 3,3 libras.</B>
+        <C>C. Entre 3,3 y 115 libras.</C>
+        <sol>B</sol>
+        <ans>B. Los cohetes que pesan menos de 3,3 libras se consideran de Clase 1 o modelos de cohete. No hay un peso máximo definido para un cohete de alta potencia, pero el impulso total máximo de 40 960 newton-segundo y las relaciones empuje/peso recomendadas limitan en la práctica el peso total de un cohete de alta potencia.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué cargas útiles NO están permitidas en un cohete de alta potencia?</test>
+        <A>A. Cargas inflamables o explosivas, o destinadas a causar daño.</A>
+        <B>B. Tanto A como C.</B>
+        <C>C. Animales vertebrados.</C>
+        <sol>B</sol>
+        <ans>B. Según la NFPA 1127, 4.11 Cargas útiles. 4.11.1 Un cohete de alta potencia no debe transportar una carga útil inflamable o explosiva. 4.11.2 Ningún cohete de alta potencia debe utilizarse para lanzar un animal vertebrado.</ans>
+    </question>
+
+    <question>
+        <test>¿Con qué materiales puede construirse un cohete de alta potencia (sin incluir el motor)?</test>
+        <A>A. Papel, madera, fibra de vidrio, plástico y acero.</A>
+        <B>B. Papel, madera, fibra de vidrio o plástico, con una cantidad mínima de metal dúctil cuando sea necesario para la integridad del fuselaje.</B>
+        <C>C. No hay restricciones en cuanto a los materiales de construcción.</C>
+        <sol>B</sol>
+        <ans>B. Según la NFPA 1127, 4.7 Materiales del fuselaje del cohete. Un cohete de alta potencia destinado a ser propulsado por uno o más motores de alta potencia debe construirse con materiales ligeros como papel, madera, caucho, plástico, fibra de vidrio o, cuando sea necesario, metal dúctil, de modo que el cohete cumpla los demás requisitos de este código.</ans>
+    </question>
+
+    <question>
+        <test>¿Quién puede poseer y tener en su poder un motor de alta potencia?</test>
+        <A>A. Una persona mayor de 18 años que sea usuario certificado.</A>
+        <B>B. Cualquier miembro de una organización de cohetería reconocida a nivel nacional.</B>
+        <C>C. Un junior que vuela dentro del Programa de Mentoría de Tripoli.</C>
+        <sol>A</sol>
+        <ans>A. Solo un usuario certificado puede poseer y tener en su poder un motor de alta potencia y ser el responsable oficial del vuelo (flyer of record) en un vuelo de alta potencia con mentor. Un junior que vuela dentro del Programa de Mentoría de Tripoli debe trabajar con un usuario certificado que se encargará del motor.</ans>
+    </question>
+
+    <question>
+        <test>¿Quién puede ser el responsable oficial del vuelo (flyer of record) en un vuelo dentro del Programa de Mentoría de Tripoli?</test>
+        <A>A. El junior.</A>
+        <B>B. Cualquier adulto mayor de 18 años.</B>
+        <C>C. El mentor, mayor de 18 años y certificado para el nivel del motor utilizado.</C>
+        <sol>C</sol>
+        <ans>C. El Programa de Mentoría de Tripoli permite a los juniors volar cohetes de alta potencia construidos por ellos mismos, pero la normativa federal y los códigos de Tripoli exigen que solo los adultos certificados puedan poseer y utilizar motores de alta potencia. Solo un adulto certificado puede ser el responsable oficial de un vuelo de alta potencia. El junior puede poner su nombre en la ficha de vuelo junto al del responsable oficial.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuándo debe determinarse la estabilidad de un cohete?</test>
+        <A>A. Antes de preparar el cohete para el vuelo.</A>
+        <B>B. Si lo solicita el RSO durante la inspección de seguridad.</B>
+        <C>C. En la fase de diseño, para los cohetes de diseño propio.</C>
+        <sol>A</sol>
+        <ans>A. Los responsables del campo realizan inspecciones para detectar posibles fallos de construcción y de diseño, pero es responsabilidad del piloto asegurarse de que el cohete se ha diseñado y construido de forma segura y de que es estable. Aunque los cohetes construidos a partir de kits suelen ser estables si se montan según las instrucciones, no siempre es así. Compruebe siempre la estabilidad de su cohete.</ans>
+    </question>
+
+    <question>
+        <test>Está construyendo un cohete de alta potencia de diseño propio, aún no probado. ¿Cuál de los siguientes métodos para determinar la estabilidad NO es seguro y no debe utilizarse?</test>
+        <A>A. Volarlo y ver si va recto, marcándolo como vuelo "heads-up" en la ficha de vuelo.</A>
+        <B>B. Usar un programa de simulación como RockSim para determinar el CP y el CG.</B>
+        <C>C. Realizar una prueba de giro (swing test).</C>
+        <sol>A</sol>
+        <ans>A. Es su responsabilidad asegurarse de que el cohete es estable antes de llevarlo a la rampa. Nunca es aceptable volar un cohete de alta potencia si no está seguro de que es estable.</ans>
+    </question>
+
+    <question>
+        <test>Está en el campo de lanzamiento y decide volar su cohete con un motor más pesado que el que usó en la simulación. Antes de llevar el cohete al RSO para la inspección de seguridad, debería:</test>
+        <A>A. No hacer nada. El CG está en el mismo lugar que con el motor original, así que no hace falta recalcularlo.</A>
+        <B>B. No hacer nada. El motor más pesado tiene más empuje, así que no hace falta comprobar el CG.</B>
+        <C>C. Recalcular el CG instalando el motor, el sistema de recuperación y la carga útil, y determinando el punto de equilibrio del cohete listo para el vuelo.</C>
+        <sol>C</sol>
+        <ans>C. El peso del motor influye en el CG, por lo que debe calcular el CG del cohete por separado para cada motor que utilice.</ans>
+    </question>
+
+    <question>
+        <test>El motor que utiliza da a su cohete una relación empuje/peso de 5:1. El viento sopla a 18 millas por hora. El RSO no ha aprobado el vuelo debido a la relación empuje/peso. ¿Cuál es la mejor opción?</test>
+        <A>A. Usar otro motor que dé una relación empuje/peso de 10:1.</A>
+        <B>B. Protestar ante el director de lanzamiento. Está cumpliendo todas las normas de seguridad.</B>
+        <C>C. Volarlo de todos modos. Está cumpliendo todas las normas de seguridad.</C>
+        <sol>A</sol>
+        <ans>A. En un día de viento, la pauta de 5:1 no es suficiente. Se necesitan motores "más rápidos", con mayor empuje inicial, para evitar que el cohete se oriente hacia el viento o haga "skywriting". NUNCA vuele un cohete que no haya superado la inspección de seguridad. (De todas formas, los responsables del campo nunca lo permitirían).</ans>
+    </question>
+
+    <question>
+        <test>Su cohete tiene una altitud prevista de 6000 pies. El RSO lo ha aprobado y ha firmado su ficha de vuelo. Sin embargo, antes de que pueda llevarlo a la rampa, se forma una capa de nubes y el techo está ahora a 3000 pies. ¿Cuál de las siguientes opciones NO es aceptable?</test>
+        <A>A. Volar el cohete tal cual. Tiene la aprobación del RSO y una ficha de vuelo firmada por él.</A>
+        <B>B. Volar el cohete solo cuando se abran las nubes y el RSO autorice vuelos hasta su altitud prevista.</B>
+        <C>C. Volver a preparar el cohete con un motor más pequeño que lo mantenga por debajo del techo de 3000 pies, rellenar una nueva ficha de vuelo y volver a pasar por el RSO antes del vuelo.</C>
+        <sol>A</sol>
+        <ans>A. El RSO realiza comprobaciones de seguridad para detectar posibles fallos. El LCO también realizaría una comprobación y probablemente se daría cuenta de la situación. Pero, aunque los responsables del campo pasen por alto estas comprobaciones, cada piloto tiene la responsabilidad inherente de actuar con criterio y volar de forma segura. Nunca lance un cohete hacia las nubes.</ans>
+    </question>
+
+    <question>
+        <test>¿Quién es responsable de garantizar que su cohete vuele de forma segura?</test>
+        <A>A. El director de lanzamiento.</A>
+        <B>B. El RSO.</B>
+        <C>C. Usted.</C>
+        <sol>C</sol>
+        <ans>C. Los responsables del campo realizarán comprobaciones de seguridad y supervisarán la actividad de vuelo para detectar posibles fallos, pero todos y cada uno de los pilotos son responsables de garantizar que su cohete cumple todas las normas de seguridad y vuela de forma segura. Su mentor es el responsable oficial del vuelo y, por tanto, también es responsable de sus vuelos. Usted y su mentor juntos deben poder garantizar que vuela de forma segura.</ans>
+    </question>
+
+    <question>
+        <test>Durante la inspección de seguridad, el RSO no se da cuenta de que ha fijado las aletas con un tipo de pegamento inadecuado para el material que utiliza. El cohete sufre un "shred" al despegar. ¿De quién es la culpa?</test>
+        <A>A. Del RSO, porque aprobó el vuelo sin fijarse en la unión de las aletas.</A>
+        <B>B. De su mentor, porque es el responsable oficial del vuelo.</B>
+        <C>C. De usted y de su mentor.</C>
+        <sol>C</sol>
+        <ans>C. Cada piloto debe hacer todo lo necesario para que sus cohetes sean seguros. Las inspecciones de seguridad y una mentoría atenta ayudan a reducir el número de vuelos fallidos, pero toda persona que construye y lanza un cohete es responsable de que su construcción sea segura y competente. Como su mentor es el responsable oficial del vuelo, asume la responsabilidad global del mismo; por eso es importante seguir sus consejos.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es el ángulo máximo de lanzamiento respecto a la vertical para un cohete de alta potencia?</test>
+        <A>A. 30°</A>
+        <B>B. 20°</B>
+        <C>C. No hay ángulo máximo de lanzamiento.</C>
+        <sol>B</sol>
+        <ans>B. Según la NFPA 1127, 4.12.3 No debe utilizarse un dispositivo de lanzamiento para lanzar un cohete de alta potencia con un ángulo superior a 20 grados respecto a la vertical.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es el viento máximo en superficie permitido para un lanzamiento seguro?</test>
+        <A>A. 30 mph.</A>
+        <B>B. 20 mph.</B>
+        <C>C. 15 mph.</C>
+        <sol>B</sol>
+        <ans>B. Según la NFPA 1127, 4.17.2 Nadie debe lanzar un cohete de alta potencia si el viento en superficie en el lanzador supera los 32 km/h (20 mph).</ans>
+    </question>
+
+    <question>
+        <test>¿Cuál es la velocidad máxima de descenso recomendada para un cohete que desciende con su paracaídas principal?</test>
+        <A>A. 30 pies por segundo.</A>
+        <B>B. 20 pies por segundo.</B>
+        <C>C. 15 pies por segundo.</C>
+        <sol>B</sol>
+        <ans>B. Fíjese en la simetría de las tres últimas respuestas: 20 pies/s de velocidad máxima de descenso, 20 mph de viento máximo y 20° de ángulo máximo de la varilla de lanzamiento. ¡Así es fácil recordarlas! Aunque Tripoli no exige cálculos de velocidad de descenso en su proceso de Nivel 3, se espera que los pilotos de todos los niveles dimensionen correctamente sus paracaídas para un descenso seguro.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuándo deben armarse los sistemas electrónicos de despliegue?</test>
+        <A>A. En la zona de preparación.</A>
+        <B>B. Cuando el cohete esté en posición vertical en la rampa de lanzamiento.</B>
+        <C>C. Cuando el cohete esté en posición vertical en la rampa de lanzamiento y el personal innecesario se haya alejado a una distancia segura.</C>
+        <sol>C</sol>
+        <ans>C. La sección 4.13 de la NFPA 1127 trata de la electrónica y los sistemas de encendido. La electrónica a bordo solo debe armarse cuando el cohete está en la rampa y en posición vertical de lanzamiento. El traslado del cohete a la posición de lanzamiento puede activar una electrónica armada previamente y provocar el disparo involuntario de los circuitos. Además, como un mal funcionamiento de la electrónica armada o un error durante el armado podrían disparar involuntariamente los circuitos, todo el personal innecesario debe abandonar la zona de lanzamiento como medida de seguridad.</ans>
+    </question>
+
+    <question>
+        <test>¿Por qué debe alejarse de la rampa cualquier persona que no sea necesaria para armar un sistema de recuperación electrónico mientras se arma?</test>
+        <A>A. Una carga de despliegue podría dispararse accidentalmente durante el armado.</A>
+        <B>B. El ruido de las personas adicionales dificulta que quien arma el sistema oiga las señales del altímetro.</B>
+        <C>C. No hay ninguna razón para que las personas innecesarias se alejen.</C>
+        <sol>A</sol>
+        <ans>A. Como se ha indicado anteriormente, un mal funcionamiento de la electrónica armada o un error durante el armado podrían disparar involuntariamente los circuitos. Por ello, todo el personal innecesario debe abandonar la zona de lanzamiento como medida de seguridad.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuándo debe armarse el ignitor del motor?</test>
+        <A>A. Antes de colocar el cohete en la rampa de lanzamiento.</A>
+        <B>B. Cuando el cohete esté en posición vertical en la rampa y la electrónica de despliegue esté armada.</B>
+        <C>C. Cuando el cohete esté en posición vertical en la rampa, la electrónica de despliegue esté armada y el personal innecesario se haya alejado a una distancia segura.</C>
+        <sol>C</sol>
+        <ans>C. El ignitor debe ser lo último que se haga en la rampa de lanzamiento. Debe insertarse en el motor y conectarse a los cables de encendido cuando todo el personal innecesario haya abandonado la zona de la rampa, como medida de seguridad.</ans>
+    </question>
+
+    <question>
+        <test>Va a lanzar su cohete desde la primera fila de rampas de alta potencia. ¿Cuándo debe llevar el cohete a la rampa?</test>
+        <A>A. Cuando todas las rampas de la misma fila que la que quiere usar estén vacías.</A>
+        <B>B. Cuando se le haya asignado una rampa y todas las rampas de la misma fila estén vacías.</B>
+        <C>C. Cuando se le haya asignado una rampa y los responsables del campo hayan anunciado que las rampas que va a utilizar están abiertas.</C>
+        <sol>C</sol>
+        <ans>C. Los responsables del campo están a cargo de que pilotos y cohetes se desplacen con seguridad por la zona de lanzamiento. Se asegurarán de que el piloto tenga una rampa asignada y decidirán cuándo es seguro acceder a ella. Un piloto nunca debe desplazarse por un campo de lanzamiento activo sin el permiso de los responsables del campo.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuándo es seguro lanzar un cohete de alta potencia?</test>
+        <A>A. Cuando todas las personas se hayan alejado a distancias seguras de las rampas y el cielo esté despejado.</A>
+        <B>B. Después de avisar a los espectadores y realizar una cuenta atrás de 5 segundos.</B>
+        <C>C. Después de A y B.</C>
+        <sol>C</sol>
+        <ans>C. Los responsables del campo deben asegurarse, antes de lanzar cualquier cohete, de que todos los participantes están dentro de las distancias de seguridad definidas por la NFPA 1127, y de que el cielo está suficientemente libre de nubes y de aeronaves. Además, según la NFPA 1127, 4.18.3, el lanzamiento de un cohete de alta potencia debe ir precedido de una cuenta atrás de 5 segundos audible en todas las zonas de lanzamiento, espectadores y aparcamiento.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuándo puede acercarse a un cohete que no se ha encendido (misfire)?</test>
+        <A>A. Cuando hayan pasado 30 segundos.</A>
+        <B>B. Cuando haya pasado un minuto y un responsable del campo le haya dado permiso.</B>
+        <C>C. Cuando hayan pasado dos minutos.</C>
+        <sol>B</sol>
+        <ans>B. Los responsables del campo no le darán permiso hasta que se cumplan las siguientes condiciones, según la NFPA 1127, 4.18.4: no debe acercarse nadie a un cohete de alta potencia que no se ha encendido hasta que (1) se haya activado el bloqueo de seguridad; (2) haya pasado un (1) minuto; (3) el RSO haya autorizado a una persona a acercarse al cohete para inspeccionarlo.</ans>
+    </question>
+
+    <question>
+        <test>Su cohete ha aterrizado justo al lado de la rampa desde la que se lanzó. ¿Cuándo es seguro recuperarlo?</test>
+        <A>A. Cuando los responsables del campo hayan anunciado que el campo está abierto y hayan autorizado a los pilotos a entrar en esa parte del campo.</A>
+        <B>B. Cuando se hayan retirado todos los cohetes de las rampas cercanas.</B>
+        <C>C. En cuanto aterrice.</C>
+        <sol>A</sol>
+        <ans>A. Los responsables del campo están a cargo de que pilotos y cohetes se desplacen con seguridad por la zona de lanzamiento. Solo autorizarán la recuperación de cohetes cuando sepan que no hay otros lanzamientos en curso.</ans>
+    </question>
+
+    <question>
+        <test>¿Cuándo está permitido atrapar al vuelo un cohete de alta potencia?</test>
+        <A>A. Nunca está permitido atrapar al vuelo un cohete de alta potencia.</A>
+        <B>B. Si el cohete pesa menos de 2,2 libras o 1 kg.</B>
+        <C>C. Si el cohete cae lo bastante despacio como para considerar que no supone un peligro.</C>
+        <sol>A</sol>
+        <ans>A. Según la NFPA 1127, 4.10.4 No debe intentarse atrapar un cohete de alta potencia cuando se aproxima al suelo.</ans>
+    </question>
+
+    <question>
+        <test>Está en la zona de espectadores. El LCO anuncia un vuelo "heads-up". Debería:</test>
+        <A>A. Seguir preparando su propio cohete. Sabe lo suficiente de cohetes como para ver cualquier cosa que se dirija hacia usted.</A>
+        <B>B. Ponerse de pie, mirar hacia la zona de lanzamiento y no perder de vista el cohete hasta que el sistema de recuperación se haya desplegado y el cohete haya aterrizado o se esté alejando de las zonas de lanzamiento y de espectadores.</B>
+        <C>C. Ponerse de pie, mirar hacia la zona de lanzamiento y prestar atención hasta que el cohete haya salido de la rampa.</C>
+        <sol>B</sol>
+        <ans>B. Según la NFPA 1127, 4.18.2, salvo las personas con movilidad reducida, todas las personas presentes en las zonas de lanzamiento, preparación, espectadores y aparcamiento durante una cuenta atrás y un lanzamiento deben ponerse de pie y mirar hacia el lanzador si el RSO lo solicita.</ans>
+    </question>
+
+    <question>
+        <test>¿Qué peligros adicionales para los espectadores y participantes pueden estar asociados a un cato (fallo catastrófico) del motor?</test>
+        <A>A. Algunas piezas del cohete pueden desprenderse y caer al suelo sin un sistema de recuperación seguro.</A>
+        <B>B. La carga de eyección del motor puede fallar, lo que provoca que el sistema de recuperación no se despliegue y que el cohete regrese al suelo en trayectoria balística.</B>
+        <C>C. Tanto A como B.</C>
+        <sol>C</sol>
+        <ans>C. Según el momento, la altitud (si la hay) y el tipo de cato, el fuselaje y/o el motor del cohete pueden proyectar piezas y restos hacia la zona de espectadores. Si el cohete permanece entero y sigue volando, el cato puede haber dañado o inutilizado la carga de eyección del motor, y el cohete puede caer en una zona de espectadores sin que se despliegue la recuperación.</ans>
+    </question>
+
+    <question>
+        <test>Al aterrizar, su cohete queda enredado en una línea eléctrica. ¿Cuál de las siguientes afirmaciones es verdadera?</test>
+        <A>A. Puede recuperar el cohete después de llamar a la compañía eléctrica e informarles de que lo va a hacer.</A>
+        <B>B. Puede recuperar el cohete sin avisar a la compañía eléctrica si parte del cohete está en el suelo.</B>
+        <C>C. No debe intentar recuperar el cohete. Debe avisar a la compañía eléctrica lo antes posible y dejar que sea ella quien lo recupere.</C>
+        <sol>C</sol>
+        <ans>C. Nunca intente recuperar un cohete de una zona peligrosa para las personas. Según la NFPA 1127, 4.10.5, no debe intentarse recuperar un cohete de alta potencia de una línea eléctrica ni de ninguna otra zona que suponga un peligro para la vida.</ans>
+    </question>
+
+    <question>
+        <test>Al aterrizar, su cohete queda enredado en una línea eléctrica. ¿Cuándo puede acercarse a la línea eléctrica para recuperar el cohete?</test>
+        <A>A. Cuando su mentor diga que es seguro hacerlo.</A>
+        <B>B. Después de avisar a la compañía eléctrica y decirles que va a retirarlo.</B>
+        <C>C. Nunca es seguro acercarse a la línea eléctrica para recuperar el cohete. Debe esperar a que la compañía eléctrica lo recupere.</C>
+        <sol>C</sol>
+        <ans>C. Nunca intente recuperar un cohete de una zona peligrosa para las personas. Según la NFPA 1127, 4.10.5, no debe intentarse recuperar un cohete de alta potencia de una línea eléctrica ni de ninguna otra zona que suponga un peligro para la vida.</ans>
+    </question>
+</exam>

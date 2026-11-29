@@ -4,18 +4,23 @@ android {
     compileSdk 37
     defaultConfig {
         applicationId "com.tripolil2test"
-        minSdkVersion 23
+        minSdk 23
         targetSdk 37
-        versionCode 10
-        versionName '1.0.10'
+        versionCode 11
+        versionName '1.0.11'
     }
     buildTypes {
         release {
-            minifyEnabled false
+            // R8 : réduction + obscurcissement + optimisation du code DEX
+            minifyEnabled true
+            // Supprime les ressources (images, layouts...) inutilisées
+            shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
-    }
-    productFlavors {
+        debug {
+            // Pas de R8 en debug pour garder des builds rapides
+            minifyEnabled false
+        }
     }
     buildFeatures {
         buildConfig true
@@ -30,12 +35,12 @@ android {
 }
 
 dependencies {
+    // Tous les .jar du dossier libs/ (s'il y en a)
     implementation fileTree(include: ['*.jar'], dir: 'libs')
-    testImplementation 'junit:junit:4.13.2'
-    //implementation 'com.android.support:appcompat-v7:25.3.1'
-    //implementation 'com.android.support:appcompat-v7:28.0.0'
-    //implementation 'androidx.appcompat:appcompat:1.7.0'
     implementation 'androidx.appcompat:appcompat:1.7.1'
+
+    testImplementation 'junit:junit:4.13.2'
+
     constraints {
         implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0") {
             because("kotlin-stdlib-jdk7 is now a part of kotlin-stdlib")

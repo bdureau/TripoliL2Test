@@ -28,4 +28,22 @@
     <string name="menu_about">About</string>
 
 
+    <!-- Main screen -->
+    <string name="select_quiz">Select a quiz and tap the start button</string>
+
+    <!-- Languages -->
+    <string name="language_phone">Phone language</string>
+    <string name="language_same_as_app">Same as application</string>
+
+    <!-- Quiz -->
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="answer_correct">Correct!</string>
+    <string name="answer_wrong">Wrong!</string>
+    <string name="quiz_passed">You have passed</string>
+    <string name="quiz_failed">You have failed</string>
+    <string name="quiz_score">Your score is: %1$d %%</string>
+    <string name="quiz_try_again">Do you want to try again?</string>
+
 </resources>
